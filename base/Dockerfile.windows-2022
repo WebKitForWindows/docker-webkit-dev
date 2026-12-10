@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/windows/server:ltsc2022@sha256:0eebcd27914f666de46f4b92911d6b4437232ba02f6fb1b019e4cd9dfa682056
+FROM mcr.microsoft.com/windows/server:ltsc2022@sha256:93adeed1829da253ce765d5588938ee522039fdba965194c0c2105fce14976a8
 
 SHELL ["powershell", "-Command", "$ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue';"]
 
