@@ -1,1 +1,1 @@
-FROM mcr.microsoft.com/dotnet/framework/runtime:4.8.1-windowsservercore-ltsc2025@sha256:573646f0ad9c18fb7b82e031118105d701991276a75d0a93e90f914072833222
+FROM mcr.microsoft.com/dotnet/framework/runtime:4.8.1-windowsservercore-ltsc2025@sha256:c5767ba9cbcc6a016b5d0e214380e317e18a17c459980bcb3532e4e8cd04f0c5
